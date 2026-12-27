@@ -14,9 +14,9 @@
 - 🔄 **Ongoing tracking support** — includes a step-tracking service for continued activity tracking.
 - 🌐 **Connected experiences** — internet access is available for online app features.
 
-## 🎨 Look and themes
+## 🎨 Themes and appearance
 
-Wordly uses an Android app theme. The current repository does not document a selectable light/dark mode or an in-app theme picker, so theme options may depend on the app build.
+The Android manifest applies the `Theme.MyApplication` app style. The repository currently does not include that style's definition, alternate color palettes, light/dark theme variants, or an in-app theme selector. The available theme choices therefore cannot be confirmed from the files published here.
 
 ## 📱 Requirements and permissions
 
