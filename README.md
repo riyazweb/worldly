@@ -35,30 +35,131 @@ Wordly is organized around three main views — **Dashboard**, **Steps Map**, an
 
 Wordly includes **21 built-in 3D Game Map themes** (`Map3DThemeCustomizer`) that dynamically recolor water, land, parks, forests, sand/beaches, glaciers, roads, footpaths, residential/commercial areas, and 3D buildings — plus a toggleable **Satellite Mode** and **Cloud Fog** layer.
 
-| # | Theme Name | Style Vibe |
-| :- | :--- | :--- |
-| 1 | **GTA Vice City (Vercetti)** | Retro neon coastal city inspired by Vice City |
-| 2 | **Tokyo Sakura Blossom** | Soft cherry-blossom pinks and crisp urban tones |
-| 3 | **Neon Synthwave 80s** | Electric magenta, cyan, and glowing 80s synth aesthetic |
-| 4 | **Desert Dunes Oasis** | Warm golden sands paired with cool oasis teal |
-| 5 | **Berry Citrus Punch** | Bright, playful berry and citrus accents |
-| 6 | **Nordic Alpine Moss** | Cool Scandinavian greens, slate, and alpine air |
-| 7 | **Miami Sunset Glow** | Tropical coral, peach, and pastel twilight hues |
-| 8 | **Arctic Aurora Borealis** | Polar night blues illuminated by aurora glow |
-| 9 | **Lavender Fields** | Calm purple, lilac, and soft meadow colors |
-| 10 | **Autumn Amber Woods** | Warm fall foliage, amber, and rustic earth tones |
-| 11 | **Deep Atlantis Coral** | Oceanic blues accented with bright coral highlights |
-| 12 | **Emerald Paris** | Lush emerald parks with classic Parisian street contrast |
-| 13 | **Paris Sunlit Gold** | Warm gilded architecture and bright sunlit avenues |
-| 14 | **Sunset Terracotta** | Mediterranean clay, terracotta orange, and warm dusk |
-| 15 | **Pacific Turquoise** | Bright coastal turquoise waters and breezy neutrals |
-| 16 | **Cyber Cobalt Blue** | High-contrast futuristic cobalt and electric blue |
-| 17 | **Royal Sapphire & Gold** | Regal deep sapphire balanced with gold trim |
-| 18 | **Kyoto Bamboo Forest** | Serene deep bamboo greens and natural timber tones |
-| 19 | **Golden Dubai Horizon** | Luxury desert gold and gleaming skyline contrast |
-| 20 | **Cosmic Nebula Violet** | Deep-space indigo and vibrant violet nebula accents |
-| 21 | **Monochrome Slate Minimal** | Clean, distraction-free grayscale slate palette |
 
+<h2 align="center">🎨 Theme Gallery</h2>
+<p align="center"><b>21 handcrafted themes. Pick your vibe.</b></p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/d1cb7714-b57e-4f2f-ac8a-502c11f0dcfd"><img src="https://github.com/user-attachments/assets/d1cb7714-b57e-4f2f-ac8a-502c11f0dcfd" width="250" alt="GTA Vice City (Vercetti)"></a><br>
+      <b>🌴 GTA Vice City (Vercetti)</b><br>
+      <sub>Retro neon coastal city</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/85ea2b21-c800-480c-b57c-24a5af36721c"><img src="https://github.com/user-attachments/assets/85ea2b21-c800-480c-b57c-24a5af36721c" width="250" alt="Tokyo Sakura Blossom"></a><br>
+      <b>🌸 Tokyo Sakura Blossom</b><br>
+      <sub>Cherry-blossom pinks, crisp urban tones</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/313a87e2-7aac-4790-96bf-a04f202c0872"><img src="https://github.com/user-attachments/assets/313a87e2-7aac-4790-96bf-a04f202c0872" width="250" alt="Neon Synthwave 80s"></a><br>
+      <b>🌆 Neon Synthwave 80s</b><br>
+      <sub>Electric magenta and cyan glow</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/818c1027-97f3-4f95-979d-8ab8b9c377a6"><img src="https://github.com/user-attachments/assets/818c1027-97f3-4f95-979d-8ab8b9c377a6" width="250" alt="Desert Dunes Oasis"></a><br>
+      <b>🏜️ Desert Dunes Oasis</b><br>
+      <sub>Golden sands, cool oasis teal</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/2282c528-2527-438d-a36a-9a5dddf35153"><img src="https://github.com/user-attachments/assets/2282c528-2527-438d-a36a-9a5dddf35153" width="250" alt="Berry Citrus Punch"></a><br>
+      <b>🍓 Berry Citrus Punch</b><br>
+      <sub>Playful berry and citrus accents</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/a3e5352c-436f-4762-9162-b2d722636482"><img src="https://github.com/user-attachments/assets/a3e5352c-436f-4762-9162-b2d722636482" width="250" alt="Nordic Alpine Moss"></a><br>
+      <b>🌿 Nordic Alpine Moss</b><br>
+      <sub>Scandinavian greens and slate</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/a893659d-ffa5-40ec-ac40-9ad1edd780fa"><img src="https://github.com/user-attachments/assets/a893659d-ffa5-40ec-ac40-9ad1edd780fa" width="250" alt="Miami Sunset Glow"></a><br>
+      <b>🌇 Miami Sunset Glow</b><br>
+      <sub>Coral, peach, pastel twilight</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/2841cc28-98e8-48b0-a282-b065a4da6ddd"><img src="https://github.com/user-attachments/assets/2841cc28-98e8-48b0-a282-b065a4da6ddd" width="250" alt="Arctic Aurora Borealis"></a><br>
+      <b>🌌 Arctic Aurora Borealis</b><br>
+      <sub>Polar night blues, aurora glow</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/f5714252-bfba-4049-a477-e89d3cab4db7"><img src="https://github.com/user-attachments/assets/f5714252-bfba-4049-a477-e89d3cab4db7" width="250" alt="Lavender Fields"></a><br>
+      <b>💜 Lavender Fields</b><br>
+      <sub>Calm purple and lilac</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/c40cdcd8-add9-42f1-826f-29c53503b150"><img src="https://github.com/user-attachments/assets/c40cdcd8-add9-42f1-826f-29c53503b150" width="250" alt="Autumn Amber Woods"></a><br>
+      <b>🍂 Autumn Amber Woods</b><br>
+      <sub>Amber and rustic earth tones</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/9d1b1104-ce46-42d6-a8a3-1f17f602af7d"><img src="https://github.com/user-attachments/assets/9d1b1104-ce46-42d6-a8a3-1f17f602af7d" width="250" alt="Deep Atlantis Coral"></a><br>
+      <b>🪸 Deep Atlantis Coral</b><br>
+      <sub>Ocean blues, coral highlights</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/5fd80528-e32a-4b1d-b113-61218a747824"><img src="https://github.com/user-attachments/assets/5fd80528-e32a-4b1d-b113-61218a747824" width="250" alt="Emerald Paris"></a><br>
+      <b>🌳 Emerald Paris</b><br>
+      <sub>Lush green, Parisian contrast</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/2f2dd303-b73e-49c5-824e-74a9070362c6"><img src="https://github.com/user-attachments/assets/2f2dd303-b73e-49c5-824e-74a9070362c6" width="250" alt="Paris Sunlit Gold"></a><br>
+      <b>✨ Paris Sunlit Gold</b><br>
+      <sub>Gilded, sunlit avenues</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/48537539-78fe-4bce-b7a2-c8dbc081d683"><img src="https://github.com/user-attachments/assets/48537539-78fe-4bce-b7a2-c8dbc081d683" width="250" alt="Sunset Terracotta"></a><br>
+      <b>🏺 Sunset Terracotta</b><br>
+      <sub>Mediterranean clay and warm dusk</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/44cef192-74ef-4e34-b069-0ae6d7a0fb05"><img src="https://github.com/user-attachments/assets/44cef192-74ef-4e34-b069-0ae6d7a0fb05" width="250" alt="Pacific Turquoise"></a><br>
+      <b>🌊 Pacific Turquoise</b><br>
+      <sub>Coastal turquoise, breezy neutrals</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/b3192e7a-51e7-4a3b-bbfd-8aa9bb39f2ec"><img src="https://github.com/user-attachments/assets/b3192e7a-51e7-4a3b-bbfd-8aa9bb39f2ec" width="250" alt="Cyber Cobalt Blue"></a><br>
+      <b>⚡ Cyber Cobalt Blue</b><br>
+      <sub>Futuristic cobalt and electric blue</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/a1f45e6e-bc7f-4118-b076-7425e50f2eb8"><img src="https://github.com/user-attachments/assets/a1f45e6e-bc7f-4118-b076-7425e50f2eb8" width="250" alt="Royal Sapphire &amp; Gold"></a><br>
+      <b>👑 Royal Sapphire &amp; Gold</b><br>
+      <sub>Deep sapphire with gold trim</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/ed565a39-bf40-4a07-9c3e-f26700840802"><img src="https://github.com/user-attachments/assets/ed565a39-bf40-4a07-9c3e-f26700840802" width="250" alt="Kyoto Bamboo Forest"></a><br>
+      <b>🎋 Kyoto Bamboo Forest</b><br>
+      <sub>Bamboo greens, natural timber</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/cb35cde8-add3-4a60-8d3d-4a6b391853ce"><img src="https://github.com/user-attachments/assets/cb35cde8-add3-4a60-8d3d-4a6b391853ce" width="250" alt="Golden Dubai Horizon"></a><br>
+      <b>🏙️ Golden Dubai Horizon</b><br>
+      <sub>Desert gold, gleaming skyline</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/2f072556-e95e-4817-810d-aed68417428a"><img src="https://github.com/user-attachments/assets/2f072556-e95e-4817-810d-aed68417428a" width="250" alt="Cosmic Nebula Violet"></a><br>
+      <b>🪐 Cosmic Nebula Violet</b><br>
+      <sub>Indigo and violet nebula</sub>
+    </td>
+    <td align="center" width="33%">
+      <i>Screenshot coming soon</i><br>
+      <b>🖤 Monochrome Slate Minimal</b><br>
+      <sub>Clean grayscale slate</sub>
+    </td>
+  </tr>
+</table>
 **Additional visual modes & typography:**
 - **Satellite Mode:** Real aerial imagery tiles via ArcGIS `World_Imagery`.
 - **Cloud Fog Animation:** Optional animated cloud overlay on top of the active map view.
