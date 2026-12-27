@@ -160,12 +160,14 @@ Wordly includes **21 built-in 3D Game Map themes** (`Map3DThemeCustomizer`) that
     </td>
   </tr>
 </table>
+
+
+---
+
 **Additional visual modes & typography:**
 - **Satellite Mode:** Real aerial imagery tiles via ArcGIS `World_Imagery`.
 - **Cloud Fog Animation:** Optional animated cloud overlay on top of the active map view.
 - **Bundled Fonts:** Uses **Figtree** for clean readable UI copy and **Fugaz One** for bold, energetic display headings.
-
----
 
 ## 🏆 Curated Challenges, Tiers & Destinations
 
