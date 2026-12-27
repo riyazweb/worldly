@@ -1,4 +1,5 @@
 # 🌍 Wordly
+<img width="2137" height="736" alt="Wordly_ A Virtual Expedition" src="https://github.com/user-attachments/assets/47a2725c-104a-43b7-9a11-172e02d4a99b" />
 
 **Turn your daily steps into a virtual expedition.** Wordly is an Android step-destination tracker that transforms everyday walking into guided journeys toward sacred landmarks, world wonders, mountain summits, and historic sites across the globe.
 
