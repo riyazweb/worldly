@@ -24,6 +24,7 @@
      </td>
   </tr>
 </table>
+
 Wordly is organized around three main views — **Dashboard**, **Steps Map**, and **Routes** — designed to make daily step goals feel like an interactive adventure.
 
 ### 🗺️ Steps Map (Focused Live Map View)
