@@ -9,6 +9,21 @@
 
 ## ✨ Core Features
 
+## 📱 App Screenshots
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/f7ac5f8c-afad-422d-a585-8f552f64a2b4" width="250" alt="Wordly Screenshot 1"/>
+    </td>
+    <td align="center">
+       <img src="https://github.com/user-attachments/assets/bdb1911f-70ae-4853-b462-452a343a6082" width="250" alt="Wordly Screenshot 3"/>
+    </td>
+    <td align="center">
+       <img src="https://github.com/user-attachments/assets/a40387b8-8709-4665-88e7-c55245c37b88" width="250" alt="Wordly Screenshot 2"/>
+     </td>
+  </tr>
+</table>
 Wordly is organized around three main views — **Dashboard**, **Steps Map**, and **Routes** — designed to make daily step goals feel like an interactive adventure.
 
 ### 🗺️ Steps Map (Focused Live Map View)
